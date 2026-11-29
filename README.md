@@ -19,3 +19,16 @@ brew install --cask VachaganGrigoryan/tap/mnome
 Resources and Disk Sweep need macOS 13 or later and run natively on Apple Silicon and Intel. Releases are not
 notarized, so macOS blocks each app on first launch: open System Settings, then Privacy & Security,
 and click Open Anyway.
+
+## Shert
+
+[Shert](https://github.com/VachaganGrigoryan/shert) is a rootless developer
+preview for running native OCI workloads on Apple Silicon.
+
+```sh
+brew install vachagangrigoryan/tap/shert
+export SHERT_EXPERIMENTAL_DARWIN=1
+shert doctor
+```
+
+[macOS install and usage guide](https://github.com/VachaganGrigoryan/shert/blob/main/docs/INSTALL-MACOS.md)
