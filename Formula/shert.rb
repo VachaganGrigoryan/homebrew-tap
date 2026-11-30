@@ -1,9 +1,9 @@
 class Shert < Formula
   desc "Build and run native OCI workloads on Apple Silicon"
   homepage "https://github.com/VachaganGrigoryan/shert"
-  url "https://github.com/VachaganGrigoryan/shert/releases/download/macos-preview-1/shert-0.1.0-macos-arm64.tar.gz"
-  version "0.1.0-preview.1"
-  sha256 "f50acfbfb21ee0f8093d2f9d401cc5829f3a6aa295c92d90bcf3fa88853ca065"
+  url "https://github.com/VachaganGrigoryan/shert/releases/download/macos-preview-2/shert-0.1.0-macos-arm64.tar.gz"
+  version "0.1.0-preview.2"
+  sha256 "13e29cde90b0a3dd101d4c901e35891fb692372b4fc5629bb7d4e85696938f2b"
   license "Apache-2.0"
 
   depends_on arch: :arm64
