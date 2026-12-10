@@ -8,7 +8,6 @@ cask "vogi" do
   homepage "https://github.com/VachaganGrigoryan/Vogi"
 
   depends_on arch: :arm64
-  depends_on macos: :big_sur
 
   app "Vogi.app"
 
