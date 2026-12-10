@@ -19,6 +19,7 @@ Installing with the full package name grants Homebrew trust for that package. [H
 | [Resources](Casks/resources-mac.rb) | System monitor inspired by GNOME Resources | macOS 13+, Apple Silicon or Intel | `brew install --cask vachagangrigoryan/tap/resources-mac` |
 | [Disk Sweep](Casks/disk-sweep.rb) | Finds caches, build output, and Docker data you can clean up | macOS 13+, Apple Silicon or Intel | `brew install --cask vachagangrigoryan/tap/disk-sweep` |
 | [Mnome](Casks/mnome.rb) | GNOME Shell-style top bar, overview, workspaces, tiling, and gestures | macOS 15+, Apple Silicon | `brew install --cask vachagangrigoryan/tap/mnome` |
+| [Vogi](Casks/vogi.rb) | Chats, spaces, and voice and video calls | macOS 11+, Apple Silicon | `brew install --cask vachagangrigoryan/tap/vogi` |
 
 The apps are distributed without notarization. If macOS blocks an app on first launch, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
