@@ -1,6 +1,6 @@
 cask "vogi" do
-  version "0.4.1"
-  sha256 "5b99c792f085a892e3e435debb8f9bf45aac9df4ee6f2ea4344db5bda6072bfd"
+  version "0.4.2"
+  sha256 "d69018838a1f7900e743138eaf7eadc6182cb395757c0b5b41127e0b5a00b86c"
 
   url "https://github.com/VachaganGrigoryan/Vogi/releases/download/v#{version}/Vogi-macOS-arm64.zip"
   name "Vogi"
